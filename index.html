@@ -71,35 +71,52 @@ header {
     align-items: center;
 }
 
+
 nav a {
-    color: #E8E0D4;
+    color: #D0A85C;
     text-decoration: none;
     font-family: Arial, sans-serif;
     font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    transition: 0.3s ease;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 12px 22px;
+    border: 1px solid #B58A3A;
+    border-radius: 3px;
+    background: linear-gradient(135deg, #17130F, #302313);
+    display: inline-block;
     position: relative;
-}
-
-nav a:hover {
-    color: #D0A85C;
+    overflow: hidden;
+    transition: 0.3s ease;
 }
 
 nav a::after {
     content: "";
     position: absolute;
-    left: 0;
-    bottom: -8px;
-    width: 0;
-    height: 2px;
-    background: #C81018;
-    transition: 0.3s ease;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 235, 180, 0.65),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: 0.7s ease;
 }
 
 nav a:hover::after {
-    width: 100%;
+    left: 150%;
 }
+
+nav a:hover {
+    color: #FFE2A0;
+    border-color: #E8CC8A;
+    box-shadow: 0 0 18px rgba(208,168,92,0.35);
+    transform: translateY(-2px);
+}
+
 
         /* HERO SECTION */
 
@@ -1149,6 +1166,7 @@ header nav {
     }
 }
 
+
 /* GALLERY LIGHTBOX */
 
 .gallery-lightbox {
@@ -1159,6 +1177,8 @@ header nav {
     background: rgba(0, 0, 0, 0.95);
     align-items: center;
     justify-content: center;
+    flex-direction: row;
+    gap: 35px;
     padding: 60px 20px;
 }
 
@@ -1167,13 +1187,25 @@ header nav {
 }
 
 .gallery-lightbox img {
-    max-width: 85%;
+    max-width: 65%;
     max-height: 75vh;
     width: auto;
     height: auto;
     object-fit: contain;
     border: 1px solid #D0A85C;
     box-shadow: 0 0 35px rgba(208,168,92,0.2);
+    order: 2;
+}
+
+.lightbox-caption {
+    position: relative;
+    bottom: auto;
+    order: 1;
+    color: #E8CC8A;
+    letter-spacing: 3px;
+    font-size: 16px;
+    text-align: right;
+    max-width: 220px;
 }
 
 .lightbox-close,
@@ -1201,17 +1233,10 @@ header nav {
     right: 15px;
 }
 
-.lightbox-caption {
-    position: absolute;
-    bottom: 20px;
-    color: #E8CC8A;
-    letter-spacing: 3px;
-    font-size: 12px;
-}
-
 .gallery-card {
     cursor: zoom-in;
 }
+
 /* LUXURY LIGHTBOX ANIMATION */
 
 .gallery-lightbox.show img {
@@ -1231,6 +1256,7 @@ header nav {
         filter: blur(0);
     }
 }
+
 
 /* FIX CHARACTER IMAGE SIZE */
 
@@ -1496,6 +1522,72 @@ header nav {
     z-index: -1;
 }
 
+.gold-button {
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    padding: 16px 34px;
+
+    color: #FFFFFF !important;
+    background: linear-gradient(
+        135deg,
+        #9B6B16,
+        #E8BC50,
+        #A87820
+    ) !important;
+
+    border: 1px solid #F5D47A;
+    border-radius: 2px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+
+    box-shadow: 0 6px 22px rgba(200, 16, 24, 0.65);
+    transition: 0.35s ease;
+}
+
+.gold-button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -130%;
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.7),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: 0.8s ease;
+}
+
+.gold-button:hover::after,
+.gold-button:active::after {
+    left: 150%;
+}
+
+.gold-button:hover,
+.gold-button:active,
+.gold-button:focus {
+    color: #FFFFFF !important;
+    background: linear-gradient(
+        135deg,
+        #A87820,
+        #F5D47A,
+        #B8872B
+    ) !important;
+
+    box-shadow: 0 7px 28px rgba(200, 16, 24, 0.8);
+    transform: translateY(-3px);
+    outline: none;
+}
+
 </style>
 </head>
 
@@ -1514,7 +1606,7 @@ header nav {
     </header>
 
 
-HERO SECTION -->
+<!-- HERO SECTION -->
 
     <section class="hero" id="home">
 
@@ -1665,21 +1757,13 @@ di<div class="menu-card">
 
     <button class="lightbox-next" onclick="changeGallery(1)">&#10095;</button>
 
-    <p class="lightbox-caption" id="lightboxCaption"></p>
+    <p class="lightimg id="lightboxImage" src="taco.jpg" alt="Croqy's French Tacos">
 
-</div>
+<button class="lightbox-next" onclick="changeGallery(1)">&#10095;</button>
 
-<div class="gallery-lightbox" id="galleryLightbox">
+<p class="lightbox-caption" id="lightboxCaption"></p>
 
-    <button class="lightbox-close" onclick="closeGallery()">×</button>
 
-    <button class="lightbox-prev" onclick="changeGallery(-1)">&#10094;</button>
-
-    <img id="lightboxImage" src="taco.jpg" alt="Croqy's French Tacos">
-
-    <button class="lightbox-next" onclick="changeGallery(1)">&#10095;</button>
-
-    <p class="lightbox-caption" id="lightboxCaption"></p>
 
 </div>
 
@@ -1800,16 +1884,16 @@ revealItems.forEach(item => {
 
 const galleryImages = [
     {
-        src: "../taco1.jpg",
+        src: "taco1.jpg",
         caption: "MADE WITH PASSION"
     },
     {
-        src: "../taco2.jpg",
+        src: "taco2.jpg",
         caption: "THE SIGNATURE TASTE"
     },
     {
-        src: "../taco3.jpg",
-caption: "THE PERFECT BITE"
+        src: "taco3.jpg",
+        caption: "THE PERFECT BITE"
     }
 ];
 

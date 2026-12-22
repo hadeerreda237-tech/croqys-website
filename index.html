@@ -1,0 +1,1857 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Croqy's | French Tacos Experience</title>
+
+    <style>
+        :root {
+            --black: #10100F;
+            --gold: #D0A85C;
+            --red: #C81018;
+            --cream: #F0E9DC;
+            --brown: #29231D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--black);
+            color: var(--cream);
+            font-family: Georgia, serif;
+        }
+
+        /* NAVIGATION */
+
+        
+header {
+    min-height: 90px;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #A30D14;
+    background: linear-gradient(90deg, #080808, #170B0D, #080808);
+    box-shadow: 0 5px 22px rgba(23,59,99,0.18);
+}
+
+        
+.logo {
+    color: #D8B56D;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-decoration: none;
+    text-shadow:
+        0 0 15px rgba(208,168,92,0.25),
+        0 2px 12px rgba(200,16,24,0.25);
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    color: #F0D69A;
+    text-shadow: 0 0 22px rgba(200,16,24,0.4);
+}
+
+
+        nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+nav a {
+    color: #E8E0D4;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+nav a:hover {
+    color: #D0A85C;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: #C81018;
+    transition: 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 580px;
+            display: flex;
+            align-items: center;
+            padding: 60px 7%;
+            position: relative;
+            background:
+                linear-gradient(90deg,
+                rgba(0,0,0,0.96) 0%,
+                rgba(0,0,0,0.75) 48%,
+                rgba(0,0,0,0.25) 100%),
+                url("taco.jpg") center/cover no-repeat,
+                #18130e;
+        }
+
+        .hero-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 1;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+} 
+
+        .welcome {
+            color: var(--gold);
+            letter-spacing: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+        
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: normal;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+    color: #F0E9DC;
+    text-shadow: 0 4px 25px rgba(208,168,92,0.25);
+}
+<h1>
+    Where Every Bite
+    <span>Becomes an Experience.</span>
+</h1>
+        .hero h1 span {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .hero-description {
+            color: #d5cbbb;
+            font-size: 16px;
+            margin-bottom: 35px;
+            font-family: Arial, sans-serif;
+        }
+
+      .gold-button {
+    display: inline-block;
+    padding: 17px 32px;
+    background: linear-gradient(135deg, #E8CC8A, #B58A42);
+    color: #100e0a;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(208, 168, 92, 0.25);
+} 
+
+        .gold-button:hover {
+            background: var(--cream);
+            transform: translateY(-3px);
+        }
+
+       
+/* MENU SECTION */
+
+.menu-section {
+    padding: 85px 6%;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at top, #3A1015 0%, #10100F 72%);
+    border-top: 1px solid rgba(208,168,92,0.25);
+    border-bottom: 1px solid rgba(208,168,92,0.25);
+}
+
+.section-label {
+    color: #D0A85C;
+    letter-spacing: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.menu-section h2 {
+    font-size: 45px;
+    color: #C81018;
+    margin-bottom: 12px;
+    text-shadow: 0 3px 18px rgba(200,16,24,0.25);
+}
+
+.section-description {
+    color: #E0D9CF;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 45px;
+}
+
+/* SUBTLE BLUE ACCENT */
+.menu-section {
+    box-shadow: inset 0 0 45px rgba(23,59,99,0.12);
+}
+
+
+
+
+   .menu-card {
+    background: linear-gradient(145deg, #211D17, #11100E);
+    border: 1px solid #D0A85C;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(208, 168, 92, 0.12);
+}
+
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        0 15px 35px rgba(200,16,24,0.25),
+        0 0 18px rgba(23,59,99,0.12);
+    border-color: #C81018;
+}
+
+.food-photo {
+    height: 280px;
+    background-image: url("./taco.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 3px solid #C81018;
+    box-shadow:
+        inset 0 -8px 20px rgba(200,16,24,0.25),
+        inset 0 0 15px rgba(23,59,99,0.10);
+    transition: 0.4s ease;
+}
+
+
+.menu-card:hover .food-photo {
+    transform: scale(1.03);
+}
+
+
+.menu-info {
+    padding: 30px 18px;
+    background: linear-gradient(
+        145deg,
+        #241216,
+        #11100E 75%
+    );
+    border-top: 1px solid rgba(200,16,24,0.35);
+}
+
+.menu-info h3 {
+    color: #E8CC8A;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+}
+
+.menu-info p {
+    color: #D8D0C5;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+
+.menu-info h3 {
+    font-size: 27px;
+    background: linear-gradient(
+        110deg,
+        #C81018,
+        #D0A85C,
+        #C81018,
+        #E8CC8A
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    font-family: Georgia, serif;
+} 
+
+.menu-info p {
+    color: #F0E9DC;
+    font-size: 14px;
+    line-height: 1.8;
+} .order-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #D0A85C, #A47B35);
+    color: #11100E;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.order-btn:hover {
+    background: #F0E9DC;
+    transform: scale(1.05);
+} 
+        /* INSTAGRAM */
+
+        .instagram-section {
+            padding: 75px 20px;
+            text-align: center;
+            background: #080808;
+            border-top: 1px solid #493821;
+        }
+
+        .instagram-section h2 {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .instagram-section h2 span {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .instagram-section p {
+            color: #c9c2b5;
+            font-family: Arial, sans-serif;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .instagram-button {
+            display: inline-block;
+            padding: 15px 30px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 2px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .instagram-button:hover {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 35px 15px;
+            border-top: 1px solid #8b6b37;
+            background: #050505;
+        }
+
+        footer .logo {
+            font-size: 32px;
+        }
+
+        footer p {
+            color: var(--gold);
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 4px;
+            margin-top: 12px;
+        }
+
+        footer .copyright {
+            color: #777;
+            letter-spacing: 0;
+            margin-top: 25px;
+        }
+
+        /* MOBILE DESIGN */
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+                padding: 20px 10px;
+            }
+
+            .logo {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 18px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            .hero {
+                min-height: 570px;
+                padding: 45px 22px;
+                background-position: 60% center;
+            }
+
+            .hero h1 {
+                font-size: 39px;
+            }
+
+            .welcome {
+                font-size: 10px;
+                letter-spacing: 3px;
+            }
+
+            .menu-section {
+                padding: 65px 20px;
+            }
+
+            .menu-section h2 {
+    font-size: 38px;
+    background: linear-gradient(
+        110deg,
+        #C81018,
+        #D0A85C,
+        #C81018,
+        #E8CC8A
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 3px;
+    font-family: Georgia, serif;
+} 
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .food-photo {
+                height: 220px;
+            }
+
+            .instagram-section h2 {
+                font-size: 29px;
+            }
+        }
+  
+.hero-content {
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* OUR STORY SECTION */
+
+.story-section {
+    padding: 100px 7%;
+    background: linear-gradient(145deg, #17130F, #0B0B0A);
+    border-top: 1px solid rgba(208, 168, 92, 0.3);
+    border-bottom: 1px solid rgba(208, 168, 92, 0.3);
+}
+
+.story-content {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.story-label {
+    color: #D0A85C;
+    font-size: 12px;
+    letter-spacing: 6px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.story-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: normal;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    color: #F0E9DC;
+}
+
+.story-content h2 span {
+    background: linear-gradient(110deg, #C81018, #D0A85C, #E8CC8A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.story-description {
+    color: #C9C1B5;
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: 0.3px;
+    max-width: 500px;
+    margin: 20px 0;
+}
+
+.story-highlight {
+    color: #D0A85C;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+/* STORY IMAGE */
+
+.story-image {
+    width: 100%;
+    height: 430px;
+    border: 1px solid rgba(208,168,92,0.65);
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    cursor: zoom-in;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.story-image:active img {
+    transform: scale(1.12);
+} 
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .story-section {
+        padding: 75px 22px;
+    }
+
+    .story-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .story-image {
+        height: 280px;
+    }
+
+    .story-content h2 {
+        font-size: 36px;
+    }
+
+    .story-description {
+        font-size: 14px;
+    }
+}
+
+
+.story-highlight {
+    color: #D0A85C;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 2;
+    margin-top: 45px;
+    letter-spacing: 1.5px;
+}
+
+/* LUXURY DIVIDER */
+
+.luxury-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 15px 25px;
+    background: #0B0B0A;
+}
+
+.luxury-divider span {
+    width: 100px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D0A85C);
+}
+
+.luxury-divider span:last-child {
+    background: linear-gradient(90deg, #D0A85C, transparent);
+}
+
+.divider-diamond {
+    color: #C81018;
+    font-size: 22px;
+    text-shadow: 0 0 12px rgba(200, 16, 24, 0.5);
+}
+
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* THE CROQY'S EXPERIENCE */
+
+.experience-section {
+    min-height: 480px;
+    padding: 100px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.78),
+            rgba(0,0,0,0.88)
+        ),
+        url("taco.jpg") center/cover no-repeat;
+    border-top: 1px solid rgba(208,168,92,0.4);
+    border-bottom: 1px solid rgba(208,168,92,0.4);
+}
+
+.experience-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.experience-label {
+    color: #D0A85C;
+    font-size: 13px;
+    letter-spacing: 6px;
+    margin-bottom: 30px;
+}
+
+.experience-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 6vw, 58px);
+    font-weight: normal;
+    line-height: 1.5;
+    color: #F0E9DC;
+    margin-bottom: 25px;
+}
+
+.experience-content h2 span {
+    display: block;
+    background: linear-gradient(110deg, #C81018, #D0A85C, #E8CC8A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.experience-content > p:last-child {
+    color: #D5CBBB;
+    font-size: 16px;
+    line-height: 2;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* INSTAGRAM SECTION */
+
+.instagram-section {
+    padding: 110px 25px;
+    text-align: center;
+    background: linear-gradient(145deg, #17130F, #0B0B0A);
+    border-top: 1px solid rgba(208,168,92,0.3);
+}
+
+.instagram-label {
+    color: #D0A85C;
+    font-size: 13px;
+    letter-spacing: 6px;
+    margin-bottom: 30px;
+}
+
+.instagram-section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: normal;
+    color: #F0E9DC;
+    line-height: 1.5;
+}
+
+.instagram-section h2 span {
+    display: block;
+    background: linear-gradient(110deg, #C81018, #D0A85C, #E8CC8A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.instagram-description {
+    color: #C9C1B5;
+    font-size: 15px;
+    line-height: 2;
+    max-width: 550px;
+    margin: 25px auto 35px;
+}
+
+.instagram-button {
+    display: inline-block;
+    padding: 16px 32px;
+    border: 1px solid #D0A85C;
+    border-radius: 30px;
+    color: #D0A85C;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+}
+
+.instagram-button:hover {
+    background: linear-gradient(135deg, #D0A85C, #E8CC8A);
+    color: #11100E;
+    box-shadow: 0 0 25px rgba(208,168,92,0.3);
+}
+
+.instagram-handle {
+    color: #D0A85C;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 17px;
+    margin-top: 28px;
+    letter-spacing: 2px;
+}
+
+
+/* CROQY'S GALLERY */
+
+.gallery-section {
+    padding: 90px 20px;
+    background: #10100F;
+    text-align: center;
+    overflow: hidden;
+}
+
+.gallery-label {
+    color: #D0A85C;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 22px;
+}
+
+.gallery-title {
+    color: #F0E9DC;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 6vw, 52px);
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.gallery-title {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 1.8s ease;
+}
+
+.gallery-section.active .gallery-title {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.2s;
+}
+
+.gallery-subtitle {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1.8s ease;
+}
+
+.gallery-section.active .gallery-subtitle {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.8s;
+}
+
+.gallery-title span {
+    color: #D0A85C;
+}
+
+.gallery-subtitle {
+    color: #C9C1B5;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    margin: 22px 0 45px;
+}
+
+.gallery-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: center;
+    gap: 18px;
+}
+
+.gallery-card {
+    position: relative;
+    height: 220px;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #D0A85C;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(208,168,92,0.15);
+}
+
+.gallery-main {
+    height: 280px;
+} 
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transform: scale(1.18);
+    transition: transform 0.7s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.28);
+} 
+
+.gallery-card:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 20px 8px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+.gallery-overlay span {
+    color: #E8CC8A;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    .gallery-grid {
+        grid-template-columns: 1fr 1.3fr 1fr;
+        max-width: 100%;
+        gap: 7px;
+    }
+
+    .gallery-card {
+        height: 110px;
+    }
+
+    .gallery-main {
+        height: 145px;
+    }
+
+    .gallery-overlay span {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+}
+
+    .gallery-section {
+        padding: 70px 18px;
+    }
+}
+
+/* CINEMATIC INTRO ANIMATION */
+
+header .logo {
+    opacity: 0;
+    animation: logoReveal 2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+header nav {
+    opacity: 0;
+    animation: navReveal 2s ease forwards;
+    animation-delay: 1.3s;
+}
+
+@keyframes logoReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes navReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SLOW HERO REVEAL */
+
+.hero .welcome {
+    opacity: 0;
+    animation: heroReveal 2s ease forwards;
+    animation-delay: 1.2s;
+}
+
+.hero h1 {
+    opacity: 0;
+    animation: heroReveal 2.4s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.hero .hero-description {
+    opacity: 0;
+    animation: heroReveal 2s ease forwards;
+    animation-delay: 5.7s;
+}
+
+.hero .gold-button {
+    opacity: 0;
+    animation: heroReveal 1.5s ease forwards, goldGlow 3s ease-in-out 4s infinite;
+    animation-delay: 2.3s, 2s;
+} 
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes goldGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(208,168,92,0);
+    }
+    50% {
+        box-shadow: 0 0 22px rgba(208,168,92,0.45);
+    }
+}
+
+/* CINEMATIC FOOD PHOTO */
+
+.food-photo {
+    animation: foodReveal 2.5s ease both,4s;
+}
+
+@keyframes foodReveal {
+    from {
+        opacity: 0;
+        transform: scale(1.12);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+/* OUR STORY CINEMATIC REVEAL */
+
+.story-label {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1.4s ease;
+}
+
+.story-content.active .story-label {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.2s;
+}
+
+.story-content h2 {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 1.5s ease;
+}
+
+.story-content.active h2 {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.8s;
+}
+
+.story-description {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 1.5s ease;
+}
+
+.story-content.active .story-description {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 1.5s;
+}
+
+.story-highlight {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1.5s ease;
+}
+
+.story-content.active .story-highlight {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 2.2s;
+}
+
+/* GALLERY CINEMATIC ANIMATION */
+
+.gallery-card {
+    opacity: 0;
+    transition: opacity 1.8s ease, transform 1.8s ease;
+}
+
+.gallery-card:nth-child(1) {
+    transform: translateX(-45px);
+}
+
+.gallery-card:nth-child(2) {
+    transform: scale(0.88);
+}
+
+.gallery-card:nth-child(3) {
+    transform: translateX(45px);
+}
+
+.gallery-section.active .gallery-card {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+}
+
+.gallery-section.active .gallery-card:nth-child(1) {
+    transition-delay: 0.3s;
+}
+
+.gallery-section.active .gallery-card:nth-child(2) {
+    transition-delay: 0.9s;
+}
+
+.gallery-section.active .gallery-card:nth-child(3) {
+    transition-delay: 1.5s;
+}
+
+/* LUXURY ORDER BUTTON ANIMATION */
+
+.order-btn {
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    animation: orderReveal 1.8s ease forwards 4s;
+}
+
+.order-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.45),
+        transparent
+    );
+    transform: skewX(-25deg);
+    animation: buttonShine 4s ease-in-out infinite 5.8s;
+}
+
+@keyframes orderReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes buttonShine {
+    0%, 65% {
+        left: -120%;
+    }
+    100% {
+        left: 150%;
+    }
+}
+
+/* GALLERY LIGHTBOX */
+
+.gallery-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.95);
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.gallery-lightbox.show {
+    display: flex;
+}
+
+.gallery-lightbox img {
+    max-width: 85%;
+    max-height: 75vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: 1px solid #D0A85C;
+    box-shadow: 0 0 35px rgba(208,168,92,0.2);
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    background: transparent;
+    border: none;
+    color: #D0A85C;
+    cursor: pointer;
+    font-size: 35px;
+    padding: 10px;
+}
+
+.lightbox-close {
+    top: 15px;
+    right: 25px;
+}
+
+.lightbox-prev {
+    left: 15px;
+}
+
+.lightbox-next {
+    right: 15px;
+}
+
+.lightbox-caption {
+    position: absolute;
+    bottom: 20px;
+    color: #E8CC8A;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.gallery-card {
+    cursor: zoom-in;
+}
+/* LUXURY LIGHTBOX ANIMATION */
+
+.gallery-lightbox.show img {
+    animation: luxuryZoom 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes luxuryZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.82);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+/* FIX CHARACTER IMAGE SIZE */
+
+.character-image {
+    width: calc(100% - 40px);
+    max-width: 340px;
+    margin: 35px auto 0;
+    padding: 5px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.character-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* FULL SCREEN CHARACTER BACKGROUND */
+
+.character-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 80px 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #10100F;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    isolation: isolate;
+}
+
+/* CHARACTER WATERMARK */
+
+.character-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+    z-index: -1;
+}
+
+.character-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.20;
+    mix-blend-mode: screen;
+    display: block;
+}
+
+/* TEXT ABOVE IMAGE */
+
+.character-label,
+.character-title,
+.character-subtitle,
+.character-quote {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.character-quote {
+    margin-top: 30px;
+}
+
+
+/* REAL CINEMATIC SMOKE BACKGROUND */
+
+.character-section {
+    background:
+        #10100F url("../smoke.jpg")
+        center center / cover no-repeat !important;
+}
+
+.character-section::before {
+    background: transparent !important;
+    animation: none !important;
+}
+
+/* MAKE CROQY'S CHARACTER MORE VISIBLE */
+
+.character-image {
+    z-index: 1;
+}
+
+.character-image img {
+    opacity: 0.80 !important;
+    mix-blend-mode: screen;
+    filter: brightness(1.15) contrast(1.12);
+}
+
+.character-image img {
+    opacity: 0.42 !important;
+    mix-blend-mode: screen;
+    filter: brightness(1.05) contrast(1.05);
+}
+
+/* LUXURY LEFT TEXT LAYOUT */
+
+.character-section {
+    align-items: flex-start !important;
+    text-align: left !important;
+    padding-left: 9% !important;
+    padding-right: 5% !important;
+}
+
+.character-label {
+    font-size: 15px !important;
+    letter-spacing: 5px !important;
+    margin-bottom: 18px;
+}
+
+.character-title {
+    font-size: clamp(48px, 8vw, 78px) !important;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.character-subtitle {
+    font-size: 19px !important;
+    max-width: 430px;
+    line-height: 1.7;
+}
+
+.character-quote {
+    font-size: 14px !important;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
+
+/* CHAMPAGNE GOLD TEXT */
+
+.character-label,
+.character-subtitle,
+.character-quote {
+    color: #E8CC8A !important;
+}
+
+.character-title {
+    background: linear-gradient(
+        100deg,
+        #FFF1CC 0%,
+        #D0A85C 35%,
+        #F7DFA0 65%,
+        #A87932 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.character-title span {
+    background: linear-gradient(
+        100deg,
+        #FFF8DF,
+        #D0A85C,
+        #F7DFA0
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* LUXURY GOLD SHIMMER */
+
+.character-title {
+    background-size: 200% auto !important;
+    animation: goldShimmer 5s linear infinite;
+}
+
+@keyframes goldShimmer {
+    0% {
+        background-position: 200% center;
+    }
+    100% {
+        background-position: -200% center;
+    }
+}
+
+/* GOLD LUXURY TITLE UNDERLINE */
+
+.character-title {
+    position: relative;
+    padding-bottom: 22px;
+}
+
+.character-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        #A87932,
+        #FFF1CC,
+        #D0A85C,
+        transparent
+    );
+    box-shadow: 0 0 12px rgba(208,168,92,.5);
+    animation: lineGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes lineGlow {
+    from {
+        opacity: .5;
+        width: 70px;
+    }
+    to {
+        opacity: 1;
+        width: 150px;
+    }
+}
+
+/* CROQY'S INSTAGRAM LUXURY BACKGROUND */
+
+.instagram-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(208,168,92,.35);
+
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(208,168,92,.16),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(200,16,24,.13),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #21180F,
+            #100F0D 55%,
+            #19100D
+        ) !important;
+}
+
+.instagram-section::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(208,168,92,.12);
+    pointer-events: none;
+    z-index: -1;
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <a href="#" class="logo">Croqy's</a>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#menu">OUR MENU</a>
+            <a href="#instagram">INSTAGRAM</a>
+        </nav>
+    </header>
+
+
+HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO CROQY'S</p>
+
+            <h1>
+                Where Every Bite
+                Becomes an <span>Experience.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover the Art of French Tacos.
+            </p>
+
+            <a href="#menu" class="gold-button">
+                EXPLORE OUR MENU →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+
+    <section class="menu-section" id="menu">
+
+        <p class="section-label">DISCOVER OUR TASTE</p>
+
+        <h2>Our Menu</h2>
+
+        <p class="section-description">
+            A Taste Made to Remember.
+        </p>
+
+di<div class="menu-card">
+
+    <div class="food-photo"></div>
+
+    <div class="menu-info">
+        <h3>French Tacos</h3>
+
+        <p>
+            Our signature French Tacos
+            with crispy golden fries.
+        </p>
+
+        <a href="https://ig.me/m/croqys.eg"
+   target="_blank" class="order-btn">
+    ORDER ON INSTAGRAM
+</a>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="luxury-divider">
+    <span></span>
+    <div class="divider-diamond">✦</div>
+    <span></span>
+</div>
+
+
+   
+ <!-- INSTAGRAM SECTION -->
+
+<!-- THE ART OF CROQY'S -->
+
+
+<section class="gallery-section" id="gallery">
+
+    <p class="gallery-label">A TASTE OF PERFECTION</p>
+
+    <h2 class="gallery-title">
+        THE ART OF <span>CROQY'S</span>
+    </h2>
+
+    <p class="gallery-subtitle">
+        More Than a Meal... It's an Experience.
+    </p>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card gallery-side" onclick="openGallery(0)">
+            <img src="../taco1.jpg" alt="Croqy's French Tacos">
+            <div class="gallery-overlay">
+                <span>MADE WITH PASSION</span>
+            </div>
+        </div>
+
+        <div class="gallery-card gallery-main" onclick="openGallery(1)">
+            <img src="../taco2.jpg" alt="Signature French Tacos">
+            <div class="gallery-overlay">
+                <span>THE SIGNATURE TASTE</span>
+            </div>
+        </div>
+
+        <div class="gallery-card gallery-side" onclick="openGallery(2)">
+            <img src="../taco3.jpg" alt="Croqy's French Tacos">
+            <div class="gallery-overlay">
+                <span>EVERY BITE MATTERS</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CROQY'S CHARACTER SECTION -->
+
+<section class="character-section">
+
+    <p class="character-label">THE FACE OF CROQY'S</p>
+
+    <h2 class="character-title">
+        MEET OUR <span>ICON</span>
+    </h2>
+
+    <p class="character-subtitle">
+        A Character. A Story. A Taste Like No Other.
+    </p>
+
+    <div class="character-image">
+        <img src="../character.jpg" alt="Croqy's Character">
+    </div>
+
+    <p class="character-quote">
+        MORE THAN A BRAND. IT'S AN EXPERIENCE.
+    </p>
+
+</section>
+
+
+<!-- GALLERY LIGHTBOX -->
+
+<div class="gallery-lightbox" id="galleryLightbox">
+
+    <button class="lightbox-close" onclick="closeGallery()">×</button>
+
+    <button class="lightbox-prev" onclick="changeGallery(-1)">&#10094;</button>
+
+    <img id="lightboxImage" src="taco.jpg" alt="Croqy's French Tacos">
+
+    <button class="lightbox-next" onclick="changeGallery(1)">&#10095;</button>
+
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+
+</div>
+
+<div class="gallery-lightbox" id="galleryLightbox">
+
+    <button class="lightbox-close" onclick="closeGallery()">×</button>
+
+    <button class="lightbox-prev" onclick="changeGallery(-1)">&#10094;</button>
+
+    <img id="lightboxImage" src="taco.jpg" alt="Croqy's French Tacos">
+
+    <button class="lightbox-next" onclick="changeGallery(1)">&#10095;</button>
+
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+
+</div>
+
+<section class="story-section">
+
+    <div class="story-content">
+
+        <div class="story-text">
+
+            <p class="story-label">OUR STORY</p>
+
+            <h2>
+                More Than Just
+                <span>French Tacos.</span>
+            </h2>
+
+            <div class="story-description">
+                At Croqy's, we believe that every bite
+                should be an unforgettable experience.
+                We bring together rich flavors, fresh
+                ingredients, and our passion for French
+                Tacos to create something truly special.
+            </div>
+
+            <p class="story-highlight">
+                Crafted with Passion. Served with Excellence.
+            </p>
+
+        </div>
+
+        <div class="story-image">
+            <img src="taco.jpg" alt="Croqy's French Tacos">
+        </div>
+
+    </div>
+
+</section>
+
+
+    <footer>
+
+        <a href="#" class="logo">Croqy's</a>
+
+        <p>FRENCH TACOS EXPERIENCE</p>
+
+        <p class="copyright">
+            © 2026 Croqy's. All Rights Reserved.
+        </p>
+
+<!-- THE CROQY'S EXPERIENCE -->
+
+<section class="experience-section">
+    <div class="experience-content">
+
+        <p class="experience-label">THE CROQY'S EXPERIENCE</p>
+
+        <h2>
+            A Different Taste.
+            <span>A Lasting Impression.</span>
+        </h2>
+
+        <p>
+            Every detail is crafted to turn an
+            ordinary meal into an extraordinary experience.
+        </p>
+
+    </div>
+</section>
+
+<!-- INSTAGRAM SECTION -->
+
+<section class="instagram-section" id="instagram">
+
+    <p class="instagram-label">FOLLOW OUR JOURNEY</p>
+
+    <h2>
+        A Taste Worth
+        <span>Sharing.</span>
+    </h2>
+
+    <p class="instagram-description">
+        Discover more delicious moments,
+        behind the scenes, and everything Croqy's.
+    </p>
+
+    <a href="https://www.instagram.com/croqys.eg/"
+       target="_blank"
+       class="instagram-button">
+        <span>FOLLOW US ON INSTAGRAM</span>
+    </a>
+
+    <p class="instagram-handle">@croqys.eg</p>
+
+</section>
+
+    </footer>
+
+<script>
+const revealItems = document.querySelectorAll(
+    '.story-content, .menu-section h2, .menu-card, .instagram-section, .gallery-section'
+);
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('reveal', 'active');
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealItems.forEach(item => {
+    item.classList.add('reveal');
+    revealObserver.observe(item);
+});
+
+const galleryImages = [
+    {
+        src: "../taco1.jpg",
+        caption: "MADE WITH PASSION"
+    },
+    {
+        src: "../taco2.jpg",
+        caption: "THE SIGNATURE TASTE"
+    },
+    {
+        src: "../taco3.jpg",
+caption: "THE PERFECT BITE"
+    }
+];
+
+let currentGalleryIndex = 0;
+
+function openGallery(index) {
+    currentGalleryIndex = index;
+    updateGallery();
+
+    document.getElementById("galleryLightbox")
+        .classList.add("show");
+}
+
+function closeGallery() {
+    document.getElementById("galleryLightbox")
+        .classList.remove("show");
+}
+
+document.getElementById("galleryLightbox").addEventListener("click", function(event) {
+    if (event.target === this) {
+        closeGallery();
+    }
+});
+
+function changeGallery(direction) {
+    currentGalleryIndex =
+        (currentGalleryIndex + direction + galleryImages.length)
+        % galleryImages.length;
+
+    updateGallery();
+}
+
+function updateGallery() {
+    document.getElementById("lightboxImage").src =
+        galleryImages[currentGalleryIndex].src;
+
+    document.getElementById("lightboxCaption").textContent =
+        galleryImages[currentGalleryIndex].caption;
+}
+
+</script>
+
+</body>
+</html>
